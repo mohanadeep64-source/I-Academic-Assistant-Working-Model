@@ -1,0 +1,51 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Databases & local persistent state
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Uploaded documents & local media
+backend/uploads/*
+!backend/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
+
+# Environment secrets and tokens
+.env
+.env.*
+!.env.example
+*.env
+secrets.json
+
+# IDE and Editor state
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and transient files
+*.log
+backend_out.log
+backend_err.log
+frontend_out.log
+frontend_err.log
+AI_Academic_Assistant.zip
